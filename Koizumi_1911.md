@@ -20,3 +20,10 @@
 
 読んだ人の感想↓   
 物体検出で、Sliding WindowのWindow表現を3次元(C, H, W)から4次元(V, U, H, W)に拡張したという研究。3次元の場合C=V x U (対象ピクセルの周辺ピクセル(V x U個)を縦に重ねる)となるが、4次元の場合は対象ピクセルを含むV x Uの「領域」を重ねる(各領域が2次元のサイズを持つため総計4次元となる)。
+
+* [LABEL SUPER-RESOLUTION NETWORKS](https://openreview.net/pdf?id=rkxwShA9Ym)
+* [GSCNN](https://github.com/nv-tlabs/GSCNN)
+
+## dataset
+
+* [airborn](https://csc.lsu.edu/~saikat/deepsat/)
